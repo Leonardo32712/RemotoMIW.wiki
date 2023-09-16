@@ -1,0 +1,1 @@
+Este es un ejemplo de footer en la wiki del proyecto.
